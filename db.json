@@ -1,0 +1,110 @@
+{
+  "backlog": {
+    "tareas": [
+      {
+        "id": "task-2002",
+        "titulo": "Integrar autenticación con JWT",
+        "descripcion": "Implementar login seguro con tokens y middlewares.",
+        "estado": "pendiente",
+        "fechaLimite": "2025-05-08"
+      },
+      {
+        "id": "task-2003",
+        "titulo": "Agregar documentación Swagger",
+        "descripcion": "Documentar todos los endpoints del backend para el equipo.",
+        "estado": "pendiente",
+        "fechaLimite": "2025-05-12"
+      },
+      {
+        "id": "task-2004",
+        "titulo": "Crear página de error 404 personalizada",
+        "descripcion": "Mejorar la experiencia de usuario en rutas no encontradas.",
+        "estado": "pendiente",
+        "fechaLimite": "2025-05-15"
+      },
+      {
+        "titulo": "asdas",
+        "descripcion": "asdasd",
+        "fechaLimite": "2025-05-02",
+        "estado": "pendiente",
+        "id": "backlog-1745541252344"
+      }
+    ]
+  },
+  "sprintList": {
+    "sprints": [
+      {
+        "id": "sprint-backend-core",
+        "nombre": "Sprint Backend Core",
+        "fechaInicio": "2025-04-22",
+        "fechaCierre": "2025-05-03",
+        "tareas": [
+          {
+            "id": "task-2102",
+            "titulo": "Configurar entorno de desarrollo",
+            "descripcion": "Dotenv, nodemon y estructura de carpetas.",
+            "estado": "pendiente",
+            "fechaLimite": "2025-04-23"
+          },
+          {
+            "id": "task-2103",
+            "titulo": "Middleware de autenticación",
+            "descripcion": "Protección de rutas privadas y manejo de errores.",
+            "estado": "completado",
+            "fechaLimite": "2025-04-30"
+          }
+        ]
+      },
+      {
+        "id": "sprint-ui-dashboard",
+        "nombre": "Sprint UI - Dashboard Admin",
+        "fechaInicio": "2025-05-04",
+        "fechaCierre": "2025-05-14",
+        "tareas": [
+          {
+            "id": "task-2201",
+            "titulo": "Diseñar interfaz de dashboard",
+            "descripcion": "Crear layout con sidebar, header y contenido principal.",
+            "estado": "pendiente",
+            "fechaLimite": "2025-05-07"
+          },
+          {
+            "id": "task-2202",
+            "titulo": "Conectar frontend con API de usuarios",
+            "descripcion": "Mostrar datos dinámicos en el dashboard.",
+            "estado": "pendiente",
+            "fechaLimite": "2025-05-10"
+          },
+          {
+            "id": "task-2203",
+            "titulo": "Agregar control de acceso al dashboard",
+            "descripcion": "Validar permisos antes de renderizar componentes.",
+            "estado": "pendiente",
+            "fechaLimite": "2025-05-13"
+          },
+          {
+            "titulo": "Implementar modelo de usuarios",
+            "descripcion": "Crear esquema de usuarios con validaciones y roles.",
+            "fechaLimite": "2025-04-24",
+            "estado": "completado",
+            "id": "task-1745542918802"
+          },
+          {
+            "titulo": "test",
+            "descripcion": "ereasasd",
+            "fechaLimite": "2025-04-24",
+            "id": "task-1745542936553",
+            "estado": "pendiente"
+          },
+          {
+            "titulo": "Diseñar esquema de base de datos",
+            "descripcion": "Definir entidades, relaciones y normalización para el sistema.",
+            "fechaLimite": "2025-05-06",
+            "estado": "pendiente",
+            "id": "task-1745544423348"
+          }
+        ]
+      }
+    ]
+  }
+}
